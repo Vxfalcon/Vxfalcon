@@ -1,5 +1,11 @@
-Profile cards are generated with [Expressive Profile](https://github.com/metawka/expressive-profile), by metawka (MIT). The upstream action is pinned to the same revision used to generate the initial cards. Its license is retained here.
+Profile cards use [Expressive Profile](https://github.com/metawka/expressive-profile),
+by metawka (MIT), pinned to commit `0dacdd6b4cd8d649b71ace733afbfe1b92649955`.
+Its license is retained here. Local renderer adaptations are described in README.md.
 
-The SVG cards embed Google Sans Flex / Roboto Flex font data (SIL Open Font License); licenses are retained here. Material Symbols uses Apache 2.0, and Simple Icons uses CC0 1.0. Brand icons belong to their respective owners.
+SVG cards and the original Phantom Wisp header embed Google Sans Flex / Roboto Flex
+font data (SIL Open Font License); licenses are retained here. Material Symbols uses
+Apache License 2.0; Simple Icons uses CC0 1.0. Brand icons belong to their owners.
 
-Edit `profile.json` to change the style or content. The daily-refresh workflow is prepared in `.profile/expressive-profile.yml`. It is not active: the connected CLI login lacks the `workflow` scope needed to publish `.github/workflows/expressive-profile.yml`. To enable it, add that template at the workflow path through an authorized GitHub session. `PROJECTS.md` preserves the detailed project write-ups and is not generated or overwritten by the action.
+Showcase previews and the Copper Client image derive from media already published
+in [the owner's portfolio](https://github.com/Vxfalcon/Vxfalcon.github.io).
+Full videos remain on the portfolio. No soundtrack is copied into this repository.

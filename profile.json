@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "Vxfalcon",
-  "seed": "#BFA875",
+  "seed": "#B8A1FF",
   "seedFromAvatar": false,
-  "scheme": "expressive",
+  "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -20,7 +20,7 @@
   "hero": {
     "greeting": "Hey, I’m",
     "name": "TrueSight",
-    "subtitle": "Minecraft clients. Server systems. Tools with character.",
+    "subtitle": "Minecraft systems. Native interfaces. Worlds with character.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
@@ -39,23 +39,23 @@
     ]
   },
   "about": {
-    "title": "Built around the game",
+    "title": "From the first idea to the final experience",
     "items": [
       {
-        "icon": "auto_awesome",
-        "label": "Ghastly — a compact Windows Minecraft client with a Phantom Wisp identity."
+        "icon": "desktop_windows",
+        "label": "Clients: native interfaces, configurable HUDs, scripting and visual effects."
+      },
+      {
+        "icon": "verified",
+        "label": "Server trust: client verification, runtime checks and staff review tools."
+      },
+      {
+        "icon": "bolt",
+        "label": "Gameplay: custom weapons, mythology classes, bosses and world events."
       },
       {
         "icon": "deployed_code",
-        "label": "Copper Client, custom server systems and the tools that connect them."
-      },
-      {
-        "icon": "palette",
-        "label": "Native interfaces, animated visuals and configurable gameplay systems."
-      },
-      {
-        "icon": "code",
-        "label": "MC Forge — a visual custom-item and ability builder for Paper."
+        "label": "Tooling: launchers, admin panels, resource-pack pipelines and editors."
       }
     ]
   },
@@ -63,12 +63,25 @@
     "title": "What I build with",
     "groups": [
       {
-        "title": "Clients & runtime",
+        "title": "Inside Minecraft",
         "items": [
           {
             "icon": "brand:openjdk",
-            "label": "Java"
+            "label": "Java / Fabric"
           },
+          {
+            "icon": "deployed_code",
+            "label": "Paper / Spigot"
+          },
+          {
+            "icon": "palette",
+            "label": "Blockbench / GLSL"
+          }
+        ]
+      },
+      {
+        "title": "Desktop & infrastructure",
+        "items": [
           {
             "icon": "brand:dotnet",
             "label": "C# / WPF"
@@ -76,27 +89,14 @@
           {
             "icon": "brand:cplusplus",
             "label": "C++"
-          }
-        ]
-      },
-      {
-        "title": "Tools & interfaces",
-        "items": [
-          {
-            "icon": "brand:electron",
-            "label": "Electron"
           },
           {
             "icon": "brand:nodedotjs",
-            "label": "Node.js"
-          },
-          {
-            "icon": "brand:git",
-            "label": "Git"
+            "label": "Node / Electron"
           },
           {
             "icon": "brand:postgresql",
-            "label": "PostgreSQL"
+            "label": "PostgreSQL / SQLite"
           }
         ]
       }
@@ -166,13 +166,13 @@
         "style": "filled"
       },
       {
-        "icon": "auto_awesome",
-        "label": "Meet Ghastly",
-        "url": "https://vxfalcon.github.io/#ghastly",
+        "icon": "animation",
+        "label": "Watch the demos",
+        "url": "#see-it-in-motion",
         "style": "tonal"
       },
       {
-        "icon": "book_2",
+        "icon": "code",
         "label": "Project notes",
         "url": "https://github.com/Vxfalcon/Vxfalcon/blob/main/PROJECTS.md",
         "style": "tonal"
