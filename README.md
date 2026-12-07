@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/phantom-wisp-dark.svg"><img src="media/phantom-wisp-light.svg" width="100%" alt="TrueSight / Vx.Falcon — Minecraft systems, native interfaces, worlds with character. Phantom Wisp."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/phantom-wisp-dark.svg"><img src="media/phantom-wisp-light.svg" width="100%" alt="TrueSight / Vx.Falcon — Minecraft Plugins, native interfaces, worlds with character. Phantom Wisp."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-l-dark.svg"><img src="assets/button-l-light.svg" width="13.774%" alt=""></picture><a href="https://vxfalcon.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="19.834%" alt="Portfolio"></picture></a><a href="#see-it-in-motion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="28.364%" alt="Watch the demos"></picture></a><a href="https://github.com/Vxfalcon/Vxfalcon/blob/main/PROJECTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="24.251%" alt="Project notes"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-r-dark.svg"><img src="assets/button-r-light.svg" width="13.774%" alt=""></picture>
 
