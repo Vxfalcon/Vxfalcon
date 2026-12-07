@@ -1,4 +1,4 @@
-# TrueSight — Minecraft Developer
+# TrueSight - Minecraft Developer
 
 I build server-side Minecraft systems end-to-end — anti-cheat, economy and event frameworks, class/ability RPG mechanics, custom items and resource packs, and the tooling that ties it all together.
 
@@ -6,8 +6,6 @@ I build server-side Minecraft systems end-to-end — anti-cheat, economy and eve
 
 **Ghastly** *(private source, in development)* — a Minecraft Java 1.21.11 Windows client with a compact C# / WPF interface, original Phantom Wisp branding, animated startup, configurable modules and a Java runtime. Includes external overlays and an in-game rendering mode. [View Ghastly on my portfolio](https://vxfalcon.github.io/#ghastly).
 
-**MC Forge** — a desktop tool for building custom Minecraft items end-to-end. Import a Blockbench model, wire up abilities from a library of 100+ built-in effect presets (damage, crowd control, mobility, summons, full custom Java) via a live-previewed builder, configure crafting recipes and NBT data, and export a ready-to-drop Paper plugin plus matching resource pack. Actively developed. *Commercial — not open source.*
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/gVScWxUKtS)
 
 **Falconia Anticheat** *(private, discontinued)* — a manual-inspection anti-cheat built for the Falconia Factions server: a required Fabric client mod ("Truesight") that reports into a self-hostable admin panel, so staff can actually look at what's running on a suspicious player's machine instead of trusting a black-box verdict.
 - Server-side handshake — a player without the client mod installed simply can't connect
